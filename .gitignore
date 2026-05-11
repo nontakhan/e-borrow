@@ -1,0 +1,15 @@
+/.env
+/.idea/
+/.vscode/
+
+# Runtime/session files
+/tmp_sessions/
+*.log
+
+# Uploaded files are runtime data. Keep the directory in git.
+/assets/uploads/*
+!/assets/uploads/.gitkeep
+
+# OS metadata
+.DS_Store
+Thumbs.db
